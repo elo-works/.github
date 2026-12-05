@@ -18,10 +18,10 @@ Public record of products built and maintained under **ELoWorks** (`github.com/e
 
 ## 2. ViolinPath
 - **Type:** Free Educational App (Web PWA & Native Android)
-- **Status:** `Live (Web)` · `Beta (Android APK)`
+- **Status:** `Live (Web & Android APK)`
 - **Live Web App:** https://violinpath-web.ai.studio/
 - **Showcase & Releases:** https://github.com/elo-works/violinpath
-- **Purpose:** Free, offline-first violin learning companion enabling beginners to learn posture, bowing, music reading, and repertoire without needing a private teacher, account, or subscription.
+- **Purpose:** Free, offline-first violin learning companion enabling beginners to learn posture, bowing, music reading, and repertoire without needing a private teacher, account, or subscription. Android `v1.0.0` is complete and shared via direct APK release (Play Store publishing optional based on user feedback).
 - **Audience:** Teenagers and adult beginners learning violin independently.
 - **Tech Stack:**
   - **Web:** React, TypeScript, Vite, VexFlow notation, Web Audio / AudioWorklet pitch & rhythm analysis, IndexedDB, PWA, Google Cloud Run (via AI Studio).
