@@ -26,16 +26,16 @@ A digital workshop building practical apps, websites, and AI-powered tools to so
 | Product | Type | Status | What It Is | Links |
 | :--- | :--- | :--- | :--- | :--- |
 | **Lily Balloon Art** | Business Site | `Live` | Official website, portfolio gallery, and quote enquiry platform for Sydney balloon styling and event decorations. | [Overview](https://github.com/elo-works/lilyballoonart) · [Live Site](https://lilyballoonart.com.au) |
-| **ViolinPath** | Web & Android App | `Live (Web)` / `Beta (Android)` | Free, offline-first violin learning companion with real-time tuner, structured lessons, sheet music, and practice tools. | [Overview](https://github.com/elo-works/violinpath) · [Live Web App](https://violinpath-web.ai.studio/) · [APK Release](https://github.com/elo-works/violinpath/releases) |
+| **ViolinPath** | Web & Android App | `Live` | Free, offline-first violin learning companion with real-time tuner, structured lessons, sheet music, and practice tools. | [Overview](https://github.com/elo-works/violinpath) · [Live Web App](https://violinpath-web.ai.studio/) · [Android APK](https://github.com/elo-works/violinpath/releases) |
 
 See **[PRODUCTS.md](https://github.com/elo-works/.github/blob/main/PRODUCTS.md)** for the full product registry (audience, tech stack, and roadmap status).
 
 ---
 
 ### Roadmap Snapshot
-- **Live:** Lily Balloon Art brand website & quote flow (`lilyballoonart.com.au`); ViolinPath Web learning app (`violinpath-web.ai.studio`).
-- **In Progress:** ViolinPath Android (`v1.0` APK available for local install/testing) and physical-device acoustic validation; Lily Balloon Art online catalogue & ordering enhancements.
-- **Planned:** Public Play Store release for ViolinPath Android and additional small-business web tools.
+- **Live:** Lily Balloon Art (`lilyballoonart.com.au`), ViolinPath Web (`violinpath-web.ai.studio`), and ViolinPath Android `v1.0.0` (direct APK download).
+- **In Progress:** Lily Balloon Art online catalogue & ordering enhancements.
+- **Future:** Additional small-business web tools, and potential Google Play publishing for ViolinPath Android based on user feedback.
 
 ### Connect
 - **Website:** [lilyballoonart.com.au](https://lilyballoonart.com.au)
