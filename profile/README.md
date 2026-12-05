@@ -11,10 +11,10 @@ A digital workshop building practical apps, websites, and AI-powered tools to so
 
 ### Products
 
-| Product | What It Is | Showcase |
+| Product | What It Is | Links |
 | :--- | :--- | :--- |
-| **ViolinPath** | Free, offline-first violin learning companion for Android and Web with real-time tuner, lessons, and sheet music. | [View Product](https://github.com/elo-works/violinpath) |
-| **Lily Balloon Art** | Official brand website and event portfolio for Sydney balloon styling and custom event decorations. | [View Product](https://github.com/elo-works/lilyballoonart) |
+| **ViolinPath** | Free, offline-first violin learning companion for Android and Web with real-time tuner, lessons, and sheet music. | [Overview](https://github.com/elo-works/violinpath) · [Live Web App](https://violinpath-web.ai.studio/) |
+| **Lily Balloon Art** | Official brand website and event portfolio for Sydney balloon styling and custom event decorations. | [Overview](https://github.com/elo-works/lilyballoonart) · [Live Website](https://lilyballoonart.com.au) |
 
 ### What We're Building
 - **Everyday Apps & Utilities:** Custom tools designed around real-world needs—such as a violin practice companion and interactive learning aids.
